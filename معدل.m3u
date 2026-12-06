@@ -56,6 +56,8 @@ https://live.i-news.tv/hls/2/stream.m3u8
 https://alahadlive.com:5443/alahadLive/streams/alahadLiveStream.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://alawla.tv/templates/Default/images/logo.png" , الأولــــى
 https://live.alawla.tv/hls/2/stream.m3u8
+#EXTINF:-1 tvg-logo=" " ,الغدير
+https://sd343444.vodu.store:3356/live/Alghadeer/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="UTV.iq@SD" tvg-logo="https://i.imgur.com/9qFHjnu.png" group-title="",UTV (1080p)
 https://mn-nl.mncdn.com/utviraqi2/64c80359/index.m3u8
 #EXTINF:-1 tvg-id="ZagrosTV.iq@SD" tvg-logo="https://i.imgur.com/9Mspf32.png" ,Zagros (720p)
